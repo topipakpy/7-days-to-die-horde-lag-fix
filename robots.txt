@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://topipakpy.github.io/7-days-to-die-horde-lag-fix/sitemap.xml
